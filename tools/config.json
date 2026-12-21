@@ -1,0 +1,33 @@
+{
+ "n": 3290,
+ "name": "Upholstery Project Planner",
+ "function": "plans how much foam and fabric a upholstery project needs, with waste allowance and cost",
+ "palette": "#c084fc",
+ "layout": "split",
+ "port": 32900,
+ "defaults": [
+  12.0,
+  0.35,
+  17.0,
+  36.0
+ ],
+ "result": [
+  5.0,
+  180.0,
+  4.2,
+  42.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of foam and fabric"
+ ],
+ "outputs": [
+  "m² to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M38 14 V62 M38 62 H88 V100 M88 62 V100 M38 62 V100 M38 38 H74\" stroke=\"#c084fc\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+}
